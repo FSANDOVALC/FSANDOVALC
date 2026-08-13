@@ -1,4 +1,11 @@
 ```text
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  FULL-STACK SOFTWARE ENGINEER  ·  5+ YEARS  ·  SAAS + CLIENT SUCCESS         │
+│  Python · React · TypeScript · SQL · PostgreSQL · AWS                        │
+│  Spanish (Native) · English (Professional) · Portuguese (Professional)       │
+└──────────────────────────────────────────────────────────────────────────────┘
+```
+```text
                                 :-::::::::::::::::::::::::::.:::::::::::::::::::::                                
                                 +###**#####***=.                   .=****+*****#*#                                
                                 *###*#*##=                               +#****###                                
@@ -36,14 +43,6 @@
                                 *#*#*++*****+.                      .**#*###****##                                
                                 *###****+++****.                   +##############                                
                                 -==+============.    .-=---:      ==-=++++++++++++ 
-```
-
-```text
-┌──────────────────────────────────────────────────────────────────────────────┐
-│  FULL-STACK SOFTWARE ENGINEER  ·  5+ YEARS  ·  SAAS + CLIENT SUCCESS         │
-│  Python · React · TypeScript · SQL · PostgreSQL · AWS                        │
-│  Spanish (Native) · English (Professional) · Portuguese (Professional)       │
-└──────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### About me
