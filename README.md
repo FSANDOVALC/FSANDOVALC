@@ -1,17 +1,49 @@
 ```text
-███████╗███████╗ █████╗ ███╗   ██╗██████╗  ██████╗ ██╗   ██╗ █████╗ ██╗      ██████╗
-██╔════╝██╔════╝██╔══██╗████╗  ██║██╔══██╗██╔═══██╗██║   ██║██╔══██╗██║     ██╔════╝
-█████╗  ███████╗███████║██╔██╗ ██║██║  ██║██║   ██║██║   ██║███████║██║     ██║     
-██╔══╝  ╚════██║██╔══██║██║╚██╗██║██║  ██║██║   ██║╚██╗ ██╔╝██╔══██║██║     ██║     
-██║     ███████║██║  ██║██║ ╚████║██████╔╝╚██████╔╝ ╚████╔╝ ██║  ██║███████╗╚██████╗
-╚═╝     ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝  ╚═════╝   ╚═══╝  ╚═╝  ╚═╝╚══════╝ ╚═════╝
+.~~~~~~~~~~~~~~~~~~~^~^^^^:::::^^^^^~~~~~~~~~~~~~^^~~:
+~BBGGGGGGBBGGP5Y?7!^^::.........::^^~7?Y5PPGPGGGPPGGG7
+~GGGPGGGG5J!^:                          .:~7JPGPPPGGG!
+~PPGGPY7^.                                   :!JPGPPP!
+~GGP?^                                          :75PG!
+~GJ:                                              .7P!
+^!                                                  ~~
+
+:~^.                                               .^.
+!BG5~    :~!7?J?7!^.              .^^!7???7~:    :JPG^
+^J5GP.:7YP5J7?YPPGP5J!.        .^?5P5PPY??J5P5?^ ?G5J.
+~5PGG^Y57^.    :75PPPP5J7:  .!?YPPPP5?^     :7Y5:JGP5^
+:JYGB7            ~?5PPPG7  ~GPPPPY~.           ^PPY?.
+~PY?^ .7!     .:::  .!JY!    ~YJ!:  :::.     !7. :7YP~
+:^    YP.  :75PPPP5J~            ^J5PGGP5?:  .YY    ::
+      JY  .5GGGPP55PG?  :7  .?  7GPPPGGGGBP:  YJ
+      .^.!J5J?7?JY5GJ:  !Y  .P. :?PPY?77?J5J!::
+        :~.       .~7:.^J!   J?::!~:       .^^
+      ^?~            !7~.     :!7^           :?^
+    ^JPY            !Y          .P:           7B5!
+   !PPP7           .!J~:      .^!Y^.          ^BBBJ.
+  7PP5P5^.   .:^!?J55PGP7.  :?5PPPP5J7~:.   .~5BBBBJ
+  5GPPPPPP55Y5PGGPPPPPPPP5YYPPPPPP5PPGGPPYYY5GGGPPB5
+. 7GPPPPPPPPPPPPPP5PPPPPPPPPP555PPPPPPPPPPGGPPPP55G~ .
+~5~7GGPPPPGGPPP5PP5PGPPP5555PP55PPPPPPPPPPPPGPPPPY~:J!
+~GP7^7Y5PPGG5YPPP5555Y5PPP55555YJJY555PPPPPPPP5Y?:~GB7
+~GGGJ  .::^^~~^~JYYYJ7!77!!!!!!!!!7??J7^^^^:...  !GGG!
+~BGGGJ          :?PPP5P55555YYY5YY55J!.         ~GPGG7
+~GG5PG:           :!J55P5PP5P555YJ7^.           YPP5P!
+~GGGGG^              .^~!7777~^:.              ^P555P!
+~GGGGGJ                                        ?P555P!
+~GPPPPP?.                                     ~GPPPPP!
+~GGGPPPPY^                                  .7PGGPPPP!
+~P5P55PPPP?:                              .!5GPPGPGGG7
+~P5PPY555JPPJ^                          ^?PPGGPGPPGGG!
+~GGGGP55PPYYPPY~.                     ~YGGGGGGGGGGGGG!
+~GGGGGPPPP55GGPGY:     .:~~~^.      .JGGGGBBBBBBBBBBB7
+.~~~~~~~~~!!~~~~!^     ^~~~~~^      ^!~~!!!!!!!!!!!!!:
 ```
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │  FULL-STACK SOFTWARE ENGINEER  ·  5+ YEARS  ·  SAAS + CLIENT SUCCESS         │
 │  Python · React · TypeScript · SQL · PostgreSQL · AWS                        │
-│  EN (Professional) · PT (Professional) · ES (Native)                         │
+│  Spanish (Native) · English (Professional) · Portuguese (Professional)       │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
